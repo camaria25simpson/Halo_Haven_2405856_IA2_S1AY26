@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Halo Haven | Login</title>
+    <link rel="stylesheet" href="../style.css">
+    <script src="../script.js" defer></script>
+</head>
+<body>
+    <header>
+       <h1>Login to Halo Haven</h1>
+       <nav>
+        <a href="index.html">Home</a>
+        <a href="register.html">Register</a>
+       </nav>
+    </header>
+
+  <section class="form-section">
+    <form id="loginForm" onsubmit="return validateLogin()">
+      <label for="loginUser">Username:</label>
+      <input type="text" id="loginUser" name="loginUser" required>
+
+      <label for="loginPass">Password:</label>
+      <input type="password" id="loginPass" name="loginPass" required>
+
+      <button type="submit">Login</button>
+    </form>
+    
+      <p> Don't have an account? <a href="register.html">Register here</a></p>
+    </section>
+
+        <footer>
+            <p>&copy; 2025 Halo Haven. All rights reserved.</p>
+        </footer>
+</body>
+</html>

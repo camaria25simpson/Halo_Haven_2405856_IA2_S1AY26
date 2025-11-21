@@ -1,0 +1,255 @@
+/* IA#2: CSS Selectors & Styling  */
+:root {
+  --main: #f8c8dc;
+  --accent: #ff6b81;
+  --bg: #fffafc;
+  --font: 'Poppins', sans-serif;
+}
+
+/* General page style */
+body {
+  font-family: var(--font);
+  background-color: var(--bg);
+  color: #333;
+  margin: 0;
+  padding: 0;
+}
+
+/* IA#2: Header & Navigation */
+header {
+  background: var(--main);
+  text-align: center;
+  padding: 1rem;
+}
+nav a {
+  margin: 0 10px;
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+}
+nav a:hover {
+  color: var(--accent);
+}
+
+/* Hero Section */
+.hero {
+  background-image: url("Assets/herobackground.jpg");
+
+  background-size: cover;
+  background-position: center;
+  height: 80vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #fff;
+  position: relative;
+  border-radius: 0 0 30px 30px;
+}
+.hero::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.3);
+  border-radius: 0 0 30px 30px;
+}
+.hero-content {
+  position: relative;
+  z-index: 1;
+  max-width: 700px;
+}
+.hero h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+.hero p {
+  font-size: 1.2rem;
+  margin-bottom: 1.5rem;
+  color: #f8f8f8;
+}
+.hero .btn {
+  background-color: var(--accent);
+  color: white;
+  padding: 12px 25px;
+  font-size: 1rem;
+  text-decoration: none;
+  border-radius: 10px;
+  transition: 0.3s ease;
+}
+.hero .btn:hover {
+  background-color: #ff4d6d;
+}
+
+/* Introduction Section */
+main {
+  text-align: center;
+  padding: 3rem 1rem;
+  background-color: #ffeef4;
+  border-radius: 20px;
+  margin: 2rem auto;
+  width: 85%;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+.intro h2 {
+  color: var(--accent);
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+}
+.intro p {
+  font-size: 1.1rem;
+  margin-bottom: 1.5rem;
+  line-height: 1.6;
+}
+.intro .btn {
+  background-color: var(--accent);
+  color: white;
+  padding: 10px 20px;
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: bold;
+}
+.intro .btn:hover {
+  background-color: #ff4d6d;
+}
+
+/* Homepage Gallery */
+.homepage {
+  text-align: center;
+  padding: 2rem 1rem;
+  background-color: #fffafc;
+}
+.homepage h2 {
+  color: var(--accent);
+  margin-bottom: 1.5rem;
+  font-weight: 700;
+}
+.homepage-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+.homepage-grid img {
+  width: 230px;
+  height: 230px;
+  object-fit: cover;
+  border-radius: 15px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+  transition: transform 0.3s ease;
+}
+.homepage-grid img:hover {
+  transform: scale(1.05);
+}
+
+/* Product grid */
+.product-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+.product {
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 1rem;
+  width: 250px;
+  text-align: center;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+}
+
+product:hover {
+    transform: scale(1.05);
+    box-shadow: 0 5px 10px rgba(0,0,0,0.2);
+    transition: 0.2s ease, box-shadow 0.2s ease;
+}
+
+.product img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+/* Forms (Login, Register, Checkout) */
+form {
+  display: flex;
+  flex-direction: column;
+  width: 300px;
+  margin: 2rem auto;
+  gap: 10px;
+}
+input {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+.form-section {
+  text-align: center;
+}
+
+/* Cart & Checkout Section */
+#cart-items,
+#cart-summary {
+  text-align: center;
+  margin: 20px;
+}
+
+.cart-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+#empty-cart-message {
+    display: none;
+    text-align: center;
+    margin-top: 2rem;
+}
+
+/* About Page */
+.about-section {
+  padding: 2rem;
+  text-align: center;
+  line-height: 1.8;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  background: var(--main);
+  padding: 1rem;
+  color: #fff;
+  margin-top: 2rem;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+  .product-container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  form {
+    width: 90%;
+  }
+
+nav a {
+    display: inline-block;
+    margin: 5px;
+}
+.hero h1 {
+    font-size: 2rem;
+  }
+  .intro {
+    width: 90%;
+    padding: 2 rem 1rem;
+  }
+  .homepage-grid img{
+    width: 180px;
+    height: 180px;
+  }
+}
